@@ -2,7 +2,7 @@
 
 single-shot texture generation for the GPU poor, inspired by today's (Apr 21/26) launch of image-2
 
-the idea is to use create a UV template to give to the model along with the image of the object, and ask the model to fill in the texture map, which we can then project/"bake" back onto the object
+the idea is to use an imageGen model to create an UV texture map to texture a 3d model from a single (or multiple) source images.
 
 e.g.
 ![](flow.png)
