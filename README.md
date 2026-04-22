@@ -2,7 +2,7 @@
 
 single-shot texture generation for the GPU poor, inspired by today's (Apr 21/26) launch of image-2
 
-the idea is to use an imageGen model to create an UV texture map to texture a 3d model from a single (or multiple) source images.
+the idea is to use an imageGen model to create an UV texture map to texture a 3d model from a single (or multiple) source images.s
 
 e.g.
 ![](flow.png)
@@ -28,7 +28,7 @@ And even after such back and forth, it still could not do it:
 But hey, atleast it generates panoramas of Googleplex pretty nicely!
 ![](image2-googleplex.png)
 
-If you're wondering, "doesn't Hunyuan3D have a `-paint` model specifically for texture gen?", yes, it does, but like all great texture generation models, it doesn't work on M{PS, LX}, and I have decided to take a break trying to [port that over](https://blog.zimengxiong.com/#post/porting-hunyuan3d-2-texture-generation-to-apple-silicon-mps), every great texture generation library seems to be reliant on `spconv` or `nvdiffrast`, for good reason.
+If you're wondering, "doesn't Hunyuan3D have a `-paint` model specifically for texture gen?", yes, it does, but like all great texture generation models, it doesn't work on M{PS, LX}, and I have decided to take a break trying to [port that over](https://blog.zimengxiong.com/#post/porting-hunyuan3d-2-texture-generation-to-apple-silicon-mps), every great texture generation model seems to be reliant on `spconv` or `nvdiffrast`, for good reason.
 
 # Usage
 0. Install blender and uv
