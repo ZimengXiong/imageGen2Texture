@@ -10,7 +10,7 @@ e.g.
 
 The artifacts from this flow^ are included in this repository.
 
-I originally wanted to do this bc of the image-2 announcment today, but I actually realized that NB is still a lot better at this task:
+I originally wanted to do this bc of the image-2 announcment today, but I actually realized that NB is still a lot better at this task, and the textures (and meshes) that image-2 gives out are demonstrably worse:
 
 
 | Image 2 | NB |
