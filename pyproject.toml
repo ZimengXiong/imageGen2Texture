@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imageGenWrapping"
+version = "0.1.0"
+description = "Automated UV Unwrapping, Alignment, and 3D Texturing Tool"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "Pillow>=9.0.0",
+]
+
+[project.scripts]
+wrap = "wrap:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
