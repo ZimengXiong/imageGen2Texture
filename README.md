@@ -8,6 +8,8 @@ e.g.
 ![](flow.png)
 [view in Excalidraw](https://excalidash.alpacawebservices.com/shared/f5b5dfde-1ab5-4a3b-bad7-f619d094bb49)
 
+The artifacts from this flow^ are included in this repository.
+
 I originally wanted to do this bc of the image-2 announcment today, but I actually realized that NB is still a lot better at this task:
 
 
@@ -27,7 +29,6 @@ But hey, atleast it generates panoramas of Googleplex pretty nicely!
 ![](image2-googleplex.png)
 
 If you're wondering, "doesn't Hunyuan3D have a `-paint` model specifically for texture gen?", yes, it does, but like all great texture generation models, it doesn't work on M{PS, LX}, and I have decided to take a break trying to [port that over](https://blog.zimengxiong.com/#post/porting-hunyuan3d-2-texture-generation-to-apple-silicon-mps), every great texture generation library seems to be reliant on `spconv` or `nvdiffrast`, for good reason.
-
 
 # Usage
 0. Install blender and uv
